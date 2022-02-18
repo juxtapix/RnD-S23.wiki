@@ -1,4 +1,4 @@
-# 1. Notes Meeting:
+# 1. Outline:
 
 ### Concepts:
 - Technological Disobedience
