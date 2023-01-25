@@ -93,7 +93,7 @@ This class will be highly participatory. You are expected to contribute to discu
 Classes will be a mixture of in-person synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
 
 **TERMINOLOGY**   
-The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](https://github.com/juxtapix/artifacts/wiki/Terminology)
+The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](https://github.com/juxtapix/Pixel_Research/wiki/Terminology)
 
 **INCLUSIVITY**  
 This class is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
