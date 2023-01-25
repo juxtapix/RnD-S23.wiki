@@ -12,6 +12,20 @@ In this special format studio class, students will investigate techniques and fr
 
 This is a production-heavy, four-credit course, where students will contribute to original research, and develop projects that combine HCI, design, and critical theory.
 
+## Studio Class Format
+
+Traditionally found in schools of art, design and architecture, the studio-style class format presents a topic/design problem/project as a basis for the semester, which is explored in a hand-on learning environment. Throughout the semester we will have lectures, demonstrations, and collaborative activities that will encourage you to experiment, question, observe, play, reframe, reflect, and be open.
+
+Students will have the space inside and outside of the classroom to explore and incorporate research in the creative process
+
+**Teaching style & in-class Content**
+
+- **Lectures:** There will be occasional lectures that will be delivered in class that presents design content or concepts that are relevant for your projects as they develop.
+- **Workshops & Demos:** Many sessions will include technical demonstrations and/or creative workshops that will help challenge your creative process and aid in your project development.
+- **Pinups & critiques:** An important of the studio environment is the pin-up/critique. Assignments and projects are presented in a group setting so that students can learn from each other and provide their own constructive feedbacks.
+
+<br>
+
 ## Syllabus
 
 ### #1: Introduction (01/26/23)
