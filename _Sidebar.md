@@ -3,4 +3,5 @@
 ## [Class 02](02.-Class)
 ## [Class 03](03.-PinUp)
 ## [Class 04](04.-Class)
+## [Class 05](05.-Class)
 ## [Resources](Resources)
