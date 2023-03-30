@@ -1,16 +1,16 @@
 FINAL:
 --------------------------------------------------------------------------------
 
-Research, design, and develop a **Interactive Device** that is critical about a topic related to Body politics. *( Feminism, Racial Bias, Abortion, Healthcare Access, Bionic Humans, Cyborgs, Non Binary Rights, ... )*
+Research, design, and develop an *Interactive Device* for a specific group or community by up-cycling an old android pixel 3 phone.
 
 <br/>
 
 _**Guidelines and Constraints:**_
-- Choose a Topic / Subject relevant to the idea of Body Politics
-- Establish 2 limitations / constraints.
-- Choose a framework to present your topic and to correlate to your critical, technological and design approach.
-- Design, make and document a **Device** or **Object** that is critical about your chosen topic.
-- Prepare for a in class Demo and Presentation of your final **Critical Object**.
+- In Groups of 2.
+- Establish 2 constraints for the final device (waterproof, solar-powered, 100% recyclable, ...)
+- Choose a minimal of 5 limitations for your starting phone using the template: [link](https://arena-attachments.s3.amazonaws.com/21153049/23facd04aa22161d13241b8228a345b9.pdf?1680195214)
+- Choose a framework to present your topic and to correlate to your critical/social, technological and design approach.
+- Prepare for a in class Demo and Presentation of your final **Interactive Device** on week 14.
 
 <br/>
 
@@ -19,12 +19,8 @@ _**Guidelines and Constraints:**_
 <br/>
 
 _**Deliverables:**_
+- Proposal Submission with your Precedent Studies, Constraints, Limitations, and Concept Proposal.  
+Due Date: **04/05/23** (Week 10)
+- Desk-Crit   
+Due Date: **04/06/23** (Week 10)
 
-- Proposal Submission with your final Topic, Group, Limitations and Framework. (Blog Post)   
-Due Date: **04/13/20** (Week 10)
-
-- Pin up & discussion of final project progress   
-Due Date: **04/27/20** (Week 12)
-
-- Final in class Demo and Presentations / Final Documentation Submission   
-Due Date: **05/11/19** (Week 14)
